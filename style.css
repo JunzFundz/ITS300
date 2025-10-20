@@ -1,0 +1,33 @@
+
+ul:nth-child {
+    color: aliceblue !important;
+}
+
+.nav-section {
+    color: rgb(255, 0, 0);
+    height: auto;
+
+    nav ul {
+        float: right;
+        display: flex;
+        flex-direction: row;
+        list-style: none;
+    }
+
+    nav ul li {
+        text-align: center;
+        margin: 20px;
+    }
+
+    a {
+        border-radius: 20px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        text-decoration: none;
+        background-color: aqua;
+        padding: 20px;
+        box-shadow: solid black ;
+    }
+}
+
+
+.content-body {}
